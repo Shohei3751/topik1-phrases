@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>TOPIK 1級 フレーズ（日→韓）</title>
+    <link>https://shohei3751.github.io/topik1-phrases/</link>
+    <language>ja</language>
+    <description>自作TOPIK 1級単語帳のフレーズ音声（日本語→韓国語）</description>
+    <itunes:author>Shohei</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:type>serial</itunes:type>
+    <item>
+      <title>001-050</title>
+      <itunes:episode>1</itunes:episode>
+      <enclosure url="https://shohei3751.github.io/topik1-phrases/episodes/topik1_001-050.mp3" length="1656144" type="audio/mpeg"/>
+      <guid isPermaLink="false">topik1-001-050</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>276</itunes:duration>
+    </item>
+    <item>
+      <title>051-100</title>
+      <itunes:episode>2</itunes:episode>
+      <enclosure url="https://shohei3751.github.io/topik1-phrases/episodes/topik1_051-100.mp3" length="1783440" type="audio/mpeg"/>
+      <guid isPermaLink="false">topik1-051-100</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>297</itunes:duration>
+    </item>
+    <item>
+      <title>101-150</title>
+      <itunes:episode>3</itunes:episode>
+      <enclosure url="https://shohei3751.github.io/topik1-phrases/episodes/topik1_101-150.mp3" length="1662624" type="audio/mpeg"/>
+      <guid isPermaLink="false">topik1-101-150</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>277</itunes:duration>
+    </item>
+    <item>
+      <title>151-200</title>
+      <itunes:episode>4</itunes:episode>
+      <enclosure url="https://shohei3751.github.io/topik1-phrases/episodes/topik1_151-200.mp3" length="1699056" type="audio/mpeg"/>
+      <guid isPermaLink="false">topik1-151-200</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>283</itunes:duration>
+    </item>
+    <item>
+      <title>201-250</title>
+      <itunes:episode>5</itunes:episode>
+      <enclosure url="https://shohei3751.github.io/topik1-phrases/episodes/topik1_201-250.mp3" length="1678608" type="audio/mpeg"/>
+      <guid isPermaLink="false">topik1-201-250</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>279</itunes:duration>
+    </item>
+    <item>
+      <title>251-300</title>
+      <itunes:episode>6</itunes:episode>
+      <enclosure url="https://shohei3751.github.io/topik1-phrases/episodes/topik1_251-300.mp3" length="1740816" type="audio/mpeg"/>
+      <guid isPermaLink="false">topik1-251-300</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>290</itunes:duration>
+    </item>
+    <item>
+      <title>301-350</title>
+      <itunes:episode>7</itunes:episode>
+      <enclosure url="https://shohei3751.github.io/topik1-phrases/episodes/topik1_301-350.mp3" length="1731312" type="audio/mpeg"/>
+      <guid isPermaLink="false">topik1-301-350</guid>
+      <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>288</itunes:duration>
+    </item>
+    <item>
+      <title>351-400</title>
+      <itunes:episode>8</itunes:episode>
+      <enclosure url="https://shohei3751.github.io/topik1-phrases/episodes/topik1_351-400.mp3" length="1746864" type="audio/mpeg"/>
+      <guid isPermaLink="false">topik1-351-400</guid>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>291</itunes:duration>
+    </item>
+    <item>
+      <title>401-450</title>
+      <itunes:episode>9</itunes:episode>
+      <enclosure url="https://shohei3751.github.io/topik1-phrases/episodes/topik1_401-450.mp3" length="1689552" type="audio/mpeg"/>
+      <guid isPermaLink="false">topik1-401-450</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>281</itunes:duration>
+    </item>
+    <item>
+      <title>451-500</title>
+      <itunes:episode>10</itunes:episode>
+      <enclosure url="https://shohei3751.github.io/topik1-phrases/episodes/topik1_451-500.mp3" length="1742400" type="audio/mpeg"/>
+      <guid isPermaLink="false">topik1-451-500</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>290</itunes:duration>
+    </item>
+    <item>
+      <title>501-550</title>
+      <itunes:episode>11</itunes:episode>
+      <enclosure url="https://shohei3751.github.io/topik1-phrases/episodes/topik1_501-550.mp3" length="1748304" type="audio/mpeg"/>
+      <guid isPermaLink="false">topik1-501-550</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>291</itunes:duration>
+    </item>
+    <item>
+      <title>551-600</title>
+      <itunes:episode>12</itunes:episode>
+      <enclosure url="https://shohei3751.github.io/topik1-phrases/episodes/topik1_551-600.mp3" length="1718352" type="audio/mpeg"/>
+      <guid isPermaLink="false">topik1-551-600</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>286</itunes:duration>
+    </item>
+    <item>
+      <title>601-650</title>
+      <itunes:episode>13</itunes:episode>
+      <enclosure url="https://shohei3751.github.io/topik1-phrases/episodes/topik1_601-650.mp3" length="1710576" type="audio/mpeg"/>
+      <guid isPermaLink="false">topik1-601-650</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>285</itunes:duration>
+    </item>
+    <item>
+      <title>651-700</title>
+      <itunes:episode>14</itunes:episode>
+      <enclosure url="https://shohei3751.github.io/topik1-phrases/episodes/topik1_651-700.mp3" length="1701216" type="audio/mpeg"/>
+      <guid isPermaLink="false">topik1-651-700</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>283</itunes:duration>
+    </item>
+    <item>
+      <title>701-733</title>
+      <itunes:episode>15</itunes:episode>
+      <enclosure url="https://shohei3751.github.io/topik1-phrases/episodes/topik1_701-733.mp3" length="1162224" type="audio/mpeg"/>
+      <guid isPermaLink="false">topik1-701-733</guid>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>193</itunes:duration>
+    </item>
+  </channel>
+</rss>
